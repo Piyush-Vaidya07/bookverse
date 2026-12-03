@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-playfair: "Playfair Display", Georgia, serif;
+    --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+    --background: 36 33% 97%;
+    --foreground: 0 0% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 15%;
+    --primary: 26 26% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 35 42% 75%;
+    --secondary-foreground: 0 0% 15%;
+    --muted: 33 27% 92%;
+    --muted-foreground: 25 12% 42%;
+    --accent: 35 80% 57%;
+    --accent-foreground: 0 0% 15%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 33 25% 88%;
+    --input: 33 25% 85%;
+    --ring: 26 26% 28%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[#FAF8F5] text-[#252525] antialiased selection:bg-[#E9A23B]/25 selection:text-[#5B4636];
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    @apply font-serif tracking-tight;
+  }
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9C3A5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5B4636;
+}
